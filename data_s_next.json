@@ -1,8 +1,8 @@
 {
-  "season" : 11,
-  "cardLevel":"16",
-  "troopLevel":"★ / ★★ / ★★★ / ★★★★",
-  "troops" : [
+  "season": 12,
+  "cardLevel": "16",
+  "troopLevel": "★ / ★★ / ★★★ / ★★★★",
+  "troops": [
     {
       "id": "dummy",
       "name": "Dummy",
@@ -20,205 +20,33 @@
       "extraInfo": null
     },
     {
-      "id": "hog_rider",
-      "name": "Hog Rider",
-      "bio": null,
-      "elixir": 5,
-      "hpLevels": "1625 / 2925 / 5265 / 9477",
-      "damageLevels": "162 / 292 / 526 / 947",
-      "hp": 947,
-      "dps": "Medium",
-      "damage": 356,
-      "hitSpeed": "1.42",
-      "range": 1,
-      "critical": 15,
-      "description": "Combat start: Leaps forwar, summoning an earthquake thad damages enemies and slows their hit and movement speed",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/hog_rider.webp",
-      "traits" : ["rider"],
-      "extraInfo": [
-        { "key": "4 stars", "value": "Earthquake lasts the whole round" },
-        { "key": "Radius", "value": "1 / 2 / 3 / 4" },
-        { "key": "Duration", "value": "3 / 3 / 3 / 20" }
-      ]
-    },
-    {
-      "id": "ram_rider",
-      "name": "Ram Rider",
-      "bio": null,
-      "elixir": 5,
-      "hpLevels": "1457 / 2622 / 4719 / 8494",
-      "damageLevels": "109 / 196 / 352 / 633",
-      "hp": 8494,
-      "dps": "Medium",
-      "damage": 633,
-      "hitSpeed": "1.42",
-      "range": 2,
-      "critical": 15,
-      "description": "Attack slows targett's movement speed",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/ram_rider.webp",
-      "traits" : ["rider"],
-      "extraInfo": [
-        { "key": "Combat start", "value": "Charges throught the arena damaging and knocking back enemies in her path" },
-        { "key": "4 star", "value": "Snare traps target, disabling hits and movement" }
-      ]
-    },
-    {
-      "id": "dark_prince",
-      "name": "Dark Prince",
-      "bio": null,
-      "elixir": 5,
-      "hpLevels": "1457 / 2622 / 4719 / 8494",
-      "damageLevels": "109 / 196 / 352 / 633",
-      "hp": 8494,
-      "dps": "Fast",
-      "damage": 633,
-      "hitSpeed": "1.42",
-      "range": 1,
-      "critical": 15,
-      "description": "Shield blocks all damage until broken",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/dark_prince.webp",
-      "traits" : ["rider"],
-      "extraInfo": [
-        { "key": "Combat start", "value": "Charges to nearest enemy, dealing double damage and stunning surrounding enemies" },
-        { "key": "4 star", "value": "Immune to control and reflects damage while shielded" }
-      ]
-    },
-    {
-      "id": "magic_archer",
-      "name": "Magic Archer",
+      "id": "knight",
+      "name": "Knight",
       "bio": null,
       "elixir": 2,
-      "hpLevels": "728 / 1019 / 1426 / 1995",
-      "damageLevels": "78 / 124 / 198 / 317",
-      "hp": 1995,
-      "dps": "Medium",
-      "damage": 317,
-      "hitSpeed": "1.25",
-      "range": 4,
-      "critical": 15,
-      "description": "Shoots a magic arrow that reflects to next target in 2 Hexes every few hits",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/magic_archer.webp",
-      "traits": ["forest"],
-      "extraInfo": null
-    },
-    {
-      "id": "goblin_cage",
-      "name": "Goblin Cage",
-      "bio": null,
-      "elixir": 3,
-      "hpLevels": "874 / 1574 / 2835 / 5098",
-      "damageLevels": "78 / 124 / 198 / 317",
-      "hp": 5098,
-      "dps": "Medium",
-      "damage": 317,
-      "hitSpeed": "1.25",
-      "range": 4,
-      "critical": 15,
-      "description": "When the Goblin Cage is Destroyed, Goblin Brawler is unleashed into the Arena",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/goblin_cage.webp",
-      "traits": ["goblin"],
-      "extraInfo": null
-    },
-    {
-      "id": "bandit",
-      "name": "Bandit",
-      "bio": null,
-      "elixir": 3,
-      "hp": 4128,
-      "hpLevels": "1008 / 1613 / 2580 / 4128",
-      "damageLevels": "111 / 200 / 360 / 647",
-      "dps": "Medium",
-      "damage": 647,
-      "hitSpeed": "1.25",
-      "range": 1,
-      "critical": 15,
-      "description": "Jumps and strikes the largest group of enemies every few seconds, dealing damage and stunning enemies in its Hex Radius for 2s",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/bandit.webp",
-      "traits": ["forest"],
-      "extraInfo": [
-        { "key": "Hit Requirement", "value": "4 / 3 / 2 / 1" },
-        { "key": "Bonus Damage", "value": "50% / 50% / 80% / 150%" }
-      ]
-    },
-    {
-      "id": "princess",
-      "name": "Princess",
-      "bio": null,
-      "elixir": 2,
-      "hpLevels": "672 / 1075 / 1719 / 2750",
-      "damageLevels": "179 / 322 / 579 / 1042",
-      "hp": 2750,
-      "dps": "Medium",
-      "damage": 1042,
-      "hitSpeed": "2.5",
-      "range": 6,
-      "critical": 15,
-      "description": "Fires flaming arrows at the farthest enemy, dealing Damage in a 2-Hex Radius",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/princess.webp",
-      "traits": ["noble"],
-      "extraInfo": [
-        { "key": "Attack Radius", "value": "2 Hex" }
-      ]
-    },
-    {
-      "id": "royalghost",
-      "name": "Royal Ghost",
-      "bio": null,
-      "elixir": 2,
-      "hp": 5229,
-      "hpLevels": "897 / 1614 / 2905 / 5229",
-      "damageLevels": "133 / 187 / 261 / 365",
-      "dps": "Medium",
-      "damage": 365,
-      "hitSpeed": "1.42",
-      "range": 1,
-      "critical": 15,
-      "description": "Becomes invisible for a short time after 3 hits",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/royal-ghost.webp",
-      "traits": ["undead"],
-      "extraInfo": [
-        { "key": "Cooldown", "value": "6s / 5s / 4s / 3s" }
-      ]
-    },
-    {
-      "id": "giant",
-      "name": "Giant",
-      "bio": null,
-      "elixir": 3,
-      "hp": 11003,
+      "hpLevels": "1040 / 1560 / 2340 / 3510",
+      "damageLevels": "65 / 97 / 145 / 218",
+      "hp": 3510,
       "dps": "Very Slow",
-      "hpLevels": "1375 / 2750 / 5501 / 11003",
-      "damageLevels": "100 / 139 / 193 / 270",
-      "damage": 270,
-      "hitSpeed": "2.5",
+      "damage": 218,
+      "hitSpeed": "1.42",
       "range": 1,
       "critical": 15,
-      "description": "Throws the nearest enemy every few seconds, dealing damage based on target's max HP",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/giant.webp",
-      "traits": ["clan"],
+      "description": "Every few seconds, taunts all enemies in range, forcing them to attack him for 2s",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/knight.webp",
+      "traits": [
+        "noble",
+        "tank"
+      ],
       "extraInfo": [
-        { "key": "% of max HP", "value": "20 / 30 / 50 / 80" }
-      ]
-    },
-    {
-      "id": "babydragon",
-      "name": "Baby Dragon",
-      "bio": null,
-      "elixir": 4,
-      "hpLevels": "945 / 1700 / 3060 / 5508",
-      "damageLevels": "118 / 211 / 380 / 685",
-      "hp": 5508,
-      "dps": "Medium",
-      "damage": 685,
-      "hitSpeed": "2",
-      "range": 2,
-      "critical": 15,
-      "description": "Burps big fireballs that deal damage in a wide area",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/babydragon.webp",
-      "traits": ["forest"],
-      "extraInfo": [
-        { "key": "Area Radius", "value": "2 Hex" },
-        { "key": "Fire", "value": "Baby Dragon and Surrounding troops gain +10%/25%/50%/100% bonusHit and Movement Speed" }
+        {
+          "key": "Taunt Radius",
+          "value": "1 / 2 / 3 / 4"
+        },
+        {
+          "key": "Cooldown",
+          "value": "4s"
+        }
       ]
     },
     {
@@ -226,118 +54,186 @@
       "name": "Archer",
       "bio": null,
       "elixir": 2,
-      "hpLevels": "520 / 1040 / 2080 / 4160",
-      "damageLevels": "91 / 145 / 232 / 371",
-      "hp": 4160,
-      "dps": "Medium",
-      "damage": 371,
-      "hitSpeed": "1",
-      "range": 4,
-      "extraInfo":  [
-        { "key": "Hit requirement", "value": "8 / 7 / 6 / 5" },
-        { "key": "Bounce Damage", "value": "100% / 100% / 100% / 200%" }
-      ],
+      "hpLevels": "780 / 1170 / 1755 / 2632",
+      "damageLevels": "130 / 195 / 292 / 438",
+      "hp": 2632,
+      "dps": "Very Slow",
+      "damage": 438,
+      "hitSpeed": "1.42",
+      "range": 3,
       "critical": 15,
       "description": "After a few hits, her arrows deal bonus damage for the rest of the round",
       "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/archer.webp",
-      "traits": ["clan"]
+      "traits": [
+        "clan",
+        "ranger"
+      ],
+      "extraInfo": [
+        {
+          "key": "Hit Requirement",
+          "value": "6 / 5 / 4 / 3"
+        },
+        {
+          "key": "Bonus Damage",
+          "value": "100% / 100% / 100% / 200%"
+        }
+      ]
     },
     {
-      "id": "knight",
-      "name": "Knight",
+      "id": "goblin",
+      "name": "Goblin",
       "bio": null,
       "elixir": 2,
-      "hpLevels": "1300 / 2600 / 5200 / 10400",
-      "damageLevels": "5 / 104 / 166 / 265",
-      "hp": 10400,
+      "hpLevels": "520 / 780 / 1170 / 1755",
+      "damageLevels": "130 / 195 / 292 / 438",
+      "hp": 1755,
       "dps": "Medium",
-      "damage": 265,
-      "hitSpeed": "1.25",
+      "damage": 438,
+      "hitSpeed": "1.11",
       "range": 1,
       "critical": 15,
-      "description": "Every few seconds taunts all enemies in range, forcing them to attack to him for s",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/knight.webp",
-      "traits": ["noble"],
-      "extraInfo":  [
-        { "key": "Taunt duration", "value": "2s" }
+      "description": "After a few hits, gain Elixir (1x per round)",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/goblin.webp",
+      "traits": [
+        "goblin",
+        "assassin"
+      ],
+      "extraInfo": [
+        {
+          "key": "Hit Requirement",
+          "value": "6 / 5 / 4 / 3"
+        },
+        {
+          "key": "Elixir Gained",
+          "value": "1 / 2 / 4 / 8"
+        }
       ]
     },
     {
-      "id": "goblin_demolisher",
-      "name": "Goblin Demolisher",
+      "id": "speargoblin",
+      "name": "Spear Goblins",
       "bio": null,
-      "elixir": 3,
-      "hpLevels": "999 / 1799 / 3238 / 5827",
-      "damageLevels": "124 / 174 / 243 / 339",
-      "hp": 5827,
+      "elixir": 2,
+      "hpLevels": "520 / 780 / 1170 / 1755",
+      "damageLevels": "130 / 195 / 292 / 438",
+      "hp": 1755,
       "dps": "Medium",
-      "damage": 339,
-      "hitSpeed": "1.66",
+      "damage": 438,
+      "hitSpeed": "1.42",
+      "range": 3,
+      "critical": 15,
+      "description": "Throws a spear and sells for 1/2/4/8 bonus Elixir",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/spear-goblin.webp",
+      "traits": [
+        "goblin",
+        "blaster"
+      ],
+      "extraInfo": null
+    },
+    {
+      "id": "bomber",
+      "name": "Bomber",
+      "bio": null,
+      "elixir": 2,
+      "hpLevels": "780 / 1170 / 1755 / 2632",
+      "damageLevels": "130 / 195 / 292 / 438",
+      "hp": 2632,
+      "dps": "Very Slow",
+      "damage": 438,
+      "hitSpeed": "1.42",
       "range": 2,
       "critical": 15,
-      "description": "Rushes to the lowest HP enemy and detonates below 50% HP, dealing AoE damage",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/goblin_demolisher.webp",
-      "traits": ["goblin"],
-      "extraInfo": null
-    },
-    {
-      "id": "royal_giant",
-      "name": "Royal Giant",
-      "bio": null,
-      "elixir": 3,
-      "hpLevels": "1300 / 2600 / 5200 / 10400",
-      "damageLevels": "130 / 208 / 332 / 531",
-      "hp": 10400,
-      "dps": "Medium",
-      "damage": 531,
-      "hitSpeed": "2",
-      "range": 3,
-      "critical": 15,
-      "description": "A slow, tanky ranger whose crown is heavier than his cannon",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/royal_giant.webp",
-      "traits": ["noble"],
-      "extraInfo": null
-    },
-    {
-      "id": "giantskeleton",
-      "name": "Giant Skeleton",
-      "bio": null,
-      "elixir": 3,
-      "hpLevels": "1181 / 2126 / 3827 / 6888",
-      "damageLevels": "83 / 115 / 161 / 224",
-      "hp": 6888,
-      "dps": "Very Slow",
-      "damage": 224,
-      "hitSpeed": "2",
-      "range": 1,
-      "critical": 15,
-      "description": "Upon defeat, he drops a bomb that explodes after 1.5s, dealing Damage and stunning enemies in his Hex Radius for 2sec",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/giant-skeleton.webp",
-      "traits": ["undead"],
+      "description": "Throws a bomb that explodes in a 2-Hex Radius. Every few hits, the bomb bounces onward, dealing damage on each landing",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/bomber.webp",
+      "traits": [
+        "undead",
+        "blaster"
+      ],
       "extraInfo": [
-        { "key": "Damage", "value": "200 / 400 / 800 / 1600" },
-        { "key": "Radius", "value": "2 / 3 / 4 / 5" },
-        { "key": "Stun duration", "value": "1 / 2 / 3 / 5" }
+        {
+          "key": "Hit Requirement",
+          "value": "4 / 3 / 2 / 1"
+        },
+        {
+          "key": "Bounce Count",
+          "value": "2 / 2 / 2 / 4"
+        },
+        {
+          "key": "Splash Damage",
+          "value": "50% (adjacent Hexes)"
+        },
+        {
+          "key": "Bouncing Bomb Damage",
+          "value": "90% of attack"
+        }
       ]
     },
     {
-      "id": "witch",
-      "name": "Witch",
+      "id": "barbarian",
+      "name": "Barbarian",
       "bio": null,
-      "elixir": 3,
-      "hpLevels": "1063 / 1913 / 3443 / 6198",
-      "damageLevels": "87 / 120 / 169 / 236",
-      "hp": 6198,
+      "elixir": 2,
+      "hpLevels": "1040 / 1560 / 2340 / 3510",
+      "damageLevels": "130 / 195 / 292 / 438",
+      "hp": 3510,
       "dps": "Medium",
-      "damage": 168,
-      "hitSpeed": "1.66",
+      "damage": 438,
+      "hitSpeed": "1.42",
+      "range": 1,
+      "critical": 15,
+      "description": "After a few hits, he gains bonus Hit and Movement Speed for the rest of the round",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/barbarian.webp",
+      "traits": [
+        "clan",
+        "assassin"
+      ],
+      "extraInfo": [
+        {
+          "key": "Locked",
+          "value": "Not in the Shop at the start of a game. A Recruit quest reward (New, Random or Hidden Recruit) gives a random locked troop and unlocks it in your Shop for the rest of that game."
+        },
+        {
+          "key": "Hit Requirement",
+          "value": "6 / 5 / 4 / 3"
+        },
+        {
+          "key": "Bonus Hit Speed",
+          "value": "50% / 50% / 50% / 100%"
+        },
+        {
+          "key": "Bonus Movement Speed",
+          "value": "30% / 30% / 30% / 60%"
+        }
+      ]
+    },
+    {
+      "id": "firecracker",
+      "name": "Firecracker",
+      "bio": null,
+      "elixir": 2,
+      "hpLevels": "780 / 1170 / 1755 / 2632",
+      "damageLevels": "195 / 292 / 438 / 656",
+      "hp": 2632,
+      "dps": "Very Slow",
+      "damage": 656,
+      "hitSpeed": "2",
       "range": 3,
       "critical": 15,
-      "description": "Every few seconds, she summons Skeletons with 50% of her max HP and attack damage",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/witch.webp",
-      "traits": ["undead"],
+      "description": "Her shots explode on impact, damaging enemies behind the target in a cone",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/firecracker.webp",
+      "traits": [
+        "forest",
+        "blaster"
+      ],
       "extraInfo": [
-        { "key": "Skeletons", "value": "2 / 3 / 4 / 8" }
+        {
+          "key": "Spark Damage",
+          "value": "20% of attack"
+        },
+        {
+          "key": "Spark Range",
+          "value": "2 / 2 / 2 / 4"
+        }
       ]
     },
     {
@@ -345,330 +241,761 @@
       "name": "Musketeer",
       "bio": null,
       "elixir": 3,
-      "hpLevels": "999 / 1799 / 3238 / 5827",
-      "damageLevels": "124 / 223 / 401 / 722",
-      "hp": 5827,
-      "dps": "Medium",
-      "damage": 722,
-      "hitSpeed": "1.42",
-      "range": 4,
-      "critical": 15,
-      "description": "A tanky gunner who pushes 3 enemies back every few hits",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/musketeer.webp",
-      "traits": ["noble"],
-      "extraInfo": [
-        { "key": "Knockback Distance", "value": "2" },
-        { "key": "Hit Requirement", "value": "4 / 3 / 2 / 1" }
-      ]
-    },
-    {
-      "id": "bomber",
-      "name": "Bomber",
-      "bio": null,
-      "elixir": 2,
-      "hpLevels": "520 / 1040 / 2080 / 4160",
-      "damageLevels": "117 / 163 / 228 / 319",
-      "hp": 4160,
-      "dps": "Medium",
-      "damage": 319,
+      "hpLevels": "999 / 1599 / 2558 / 4092",
+      "damageLevels": "124 / 198 / 317 / 507",
+      "hp": 4092,
+      "dps": "Very Slow",
+      "damage": 507,
       "hitSpeed": "1.42",
       "range": 3,
       "critical": 15,
-      "description": "Throws a bomb at the nearest enemy, dealing Damage in a 2-Hex Radius",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/bomber.webp",
-      "traits" : ["undead"]
-    },
-    {
-      "id": "barbarian",
-      "name": "Barbarian",
-      "bio": null,
-      "elixir": 2,
-      "hpLevels": "910 / 1638 / 2948 / 5306",
-      "damageLevels": "104 / 166 / 265 / 423",
-      "hp": 5306,
-      "dps": "Medium",
-      "damage": 423,
-      "hitSpeed": "1.25",
-      "range": 1,
-      "extraInfo": null,
-      "critical": 15,
-      "description": "An all-around melee attacker with a mean mustache",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/barbarian.webp",
-      "traits": ["clan"]
+      "description": "Combat Start: Snipes the farthest enemy in 6-Hex Radius 3x, dealing bonus damage and briefly stunning target",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/musketeer.webp",
+      "traits": [
+        "noble",
+        "ranger"
+      ],
+      "extraInfo": [
+        {
+          "key": "Bonus Damage",
+          "value": "100% / 100% / 100% / 200%"
+        },
+        {
+          "key": "Stun Duration",
+          "value": "0.5s"
+        }
+      ]
     },
     {
       "id": "valkyrie",
       "name": "Valkyrie",
       "bio": null,
       "elixir": 3,
-      "hpLevels": "1124 / 2249 / 4498 / 8996",
-      "damageLevels": "149 / 239 / 382 / 611",
-      "hp": 8996,
-      "dps": "Medium",
-      "damage": 611,
-      "hitSpeed": "2",
-      "range": 1,
-      "extraInfo": null,
-      "critical": 15,
-      "description": "A melee master who channels her rage into area Damage",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/valkyrie.webp",
-      "traits": ["clan"]
-    },
-    {
-      "id": "speargoblin",
-      "name": "Spear Goblin",
-      "bio": null,
-      "elixir": 2,
-      "hpLevels": "390 / 780 / 1560 / 3120",
-      "damageLevels": "195 / 312 / 499 / 798",
-      "hp": 3120,
-      "dps": "Medium",
-      "damage": 798,
-      "hitSpeed": "1.6",
-      "range": 3,
-      "critical": 15,
-      "description": "Spears that slice through wind at such a wide range that he doesn't even need armor",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/spear-goblin.webp",
-      "traits" : ["goblin"]
-    },
-    {
-      "id": "firecracker",
-      "name": "Firecracker",
-      "bio": null,
-      "elixir": 2,
-      "hpLevels": "520 / 728 / 1019 / 1426",
-      "damageLevels": "104 / 166 / 265 / 423",
-      "hp": 1426,
-      "dps": "Medium",
-      "damage": 423,
-      "hitSpeed": "1.6",
-      "range": 3,
-      "critical": 15,
-      "description": "Fires a projectile that explodes on impact, damaging enemies behind target in a cone and knocking her back 1 hex every few hits",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/firecracker.webp",
-      "traits" : ["forest"]
-    },
-    {
-      "id": "archerqueen",
-      "name": "Archer Queen",
-      "bio": null,
-      "elixir": 4,
-      "hpLevels": "920 / 1656 / 2980 / 5365",
-      "damageLevels": "109 / 152 / 211 / 296",
-      "hp": 5365,
-      "dps": "Very slow",
-      "damage": 296,
+      "hpLevels": "1500 / 2399 / 3838 / 6141",
+      "damageLevels": "93 / 149 / 239 / 382",
+      "hp": 6141,
+      "dps": "Very Slow",
+      "damage": 382,
       "hitSpeed": "1.42",
-      "range": 4,
+      "range": 1,
       "critical": 15,
-      "description": "Becomes invisible and rapidly fires 4 shots every few hits. Hits to Activate Ability 4/3/2/1",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/archer-queen.webp",
-      "traits": ["clan"],
+      "description": "After a few hits, she starts spinning and damages surrounding enemies for the rest of the round",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/valkyrie.webp",
+      "traits": [
+        "clan",
+        "warrior"
+      ],
       "extraInfo": [
-        { "key": "Targets", "value": "2 / 3 / 4 / 6" },
-        { "key": "Hit requirement", "value": "4 / 3 / 2 / 1" }
+        {
+          "key": "Hit Requirement",
+          "value": "6 / 5 / 4 / 3"
+        },
+        {
+          "key": "Hex Radius",
+          "value": "1 / 1 / 1 / 3"
+        },
+        {
+          "key": "Spin Damage",
+          "value": "100% of attack every 0.5s"
+        }
       ]
     },
     {
-      "id": "goblin",
-      "name": "Goblin",
+      "id": "pekka",
+      "name": "P.E.K.K.A",
       "bio": null,
-      "hpLevels": "455 / 728 / 1164 / 1862",
-      "damageLevels": "117 / 163 / 228 / 319",
-      "elixir": 2,
-      "hp": 1862,
-      "dps": "Medium",
-      "damage": 319,
-      "hitSpeed": "1",
+      "elixir": 3,
+      "hpLevels": "1891 / 3026 / 4841 / 7745",
+      "damageLevels": "354 / 566 / 906 / 1449",
+      "hp": 7745,
+      "dps": "Very Slow",
+      "damage": 1449,
+      "hitSpeed": "2",
       "range": 1,
       "critical": 15,
-      "description": "Goblin speed and melee skills eliminate the need for that pesky armor",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/goblin.webp",
-      "traits": ["goblin"],
-      "extraInfo": null
+      "description": "Every few seconds, her swing reaches all enemies in its direction and deals extra damage",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/pekka.webp",
+      "traits": [
+        "ace",
+        "superstar"
+      ],
+      "extraInfo": [
+        {
+          "key": "Cooldown",
+          "value": "5 / 4 / 3 / 2"
+        },
+        {
+          "key": "Swing Damage",
+          "value": "150% of attack"
+        },
+        {
+          "key": "Swing Length",
+          "value": "3 / 3 / 3 / 4 Hex"
+        }
+      ]
+    },
+    {
+      "id": "dark_prince",
+      "name": "Dark Prince",
+      "bio": null,
+      "elixir": 3,
+      "hpLevels": "1418 / 2268 / 3629 / 5807",
+      "damageLevels": "118 / 188 / 301 / 482",
+      "hp": 5807,
+      "dps": "Fast",
+      "damage": 482,
+      "hitSpeed": "1.42",
+      "range": 1,
+      "critical": 15,
+      "description": "Combat Start: Charges to nearest enemy, dealing double damage and stunning enemies in front of him. Attacks hit all enemies in front of him",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/dark_prince.webp",
+      "traits": [
+        "ace",
+        "warrior"
+      ],
+      "extraInfo": [
+        {
+          "key": "Hex Radius",
+          "value": "1 / 1 / 1 / 2"
+        },
+        {
+          "key": "Charge Damage",
+          "value": "182 / 273 / 409 / 613"
+        },
+        {
+          "key": "Stun Duration",
+          "value": "1.5s"
+        }
+      ]
+    },
+    {
+      "id": "giantskeleton",
+      "name": "Giant Skeleton",
+      "bio": null,
+      "elixir": 3,
+      "hpLevels": "1418 / 2268 / 3629 / 5807",
+      "damageLevels": "58 / 93 / 149 / 239",
+      "hp": 5807,
+      "dps": "Very Slow",
+      "damage": 239,
+      "hitSpeed": "2",
+      "range": 1,
+      "critical": 15,
+      "description": "Upon defeat, he drops a bomb that explodes after 1.5s, dealing damage and stunning enemies in his Hex Radius",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/giant-skeleton.webp",
+      "traits": [
+        "undead",
+        "tank"
+      ],
+      "extraInfo": [
+        {
+          "key": "Locked",
+          "value": "Not in the Shop at the start of a game. A Recruit quest reward (New, Random or Hidden Recruit) gives a random locked troop and unlocks it in your Shop for the rest of that game."
+        },
+        {
+          "key": "Stun Duration",
+          "value": "2 / 2 / 2 / 4"
+        },
+        {
+          "key": "Stun Radius",
+          "value": "1 / 2 / 3 / 4"
+        },
+        {
+          "key": "Bomb Damage",
+          "value": "200 / 400 / 800 / 1600"
+        }
+      ]
     },
     {
       "id": "dartgoblin",
       "name": "Dart Goblin",
       "bio": null,
       "elixir": 3,
-      "hpLevels": "562 / 899 / 1439 / 2302",
-      "damageLevels": "124 / 174 / 243 / 339",
-      "hp": 2302,
-      "dps": "Medium",
-      "damage": 339,
-      "hitSpeed": "0.83",
+      "hpLevels": "750 / 1199 / 1918 / 3069",
+      "damageLevels": "93 / 149 / 239 / 382",
+      "hp": 3069,
+      "dps": "Fast",
+      "damage": 382,
+      "hitSpeed": "1.11",
       "range": 4,
       "critical": 15,
-      "description": "An unarmored ranged attacker who runs fast, shoots far, and chews gum",
+      "description": "After a few hits, every dart poisons its target, dealing damage over time based on their max HP (stacks up to 5x)",
       "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/dart-goblin.webp",
-      "traits": ["goblin"],
-      "extraInfo": null
+      "traits": [
+        "goblin",
+        "ranger"
+      ],
+      "extraInfo": [
+        {
+          "key": "Hit Requirement",
+          "value": "6 / 5 / 4 / 3"
+        },
+        {
+          "key": "% of max HP",
+          "value": "1% / 2% / 3% / 5%"
+        },
+        {
+          "key": "Poison Duration",
+          "value": "3s (ticks every 1s, per stack)"
+        }
+      ]
+    },
+    {
+      "id": "goblin_demolisher",
+      "name": "Goblin Demolisher",
+      "bio": null,
+      "elixir": 3,
+      "hpLevels": "999 / 1599 / 2558 / 4092",
+      "damageLevels": "93 / 149 / 239 / 382",
+      "hp": 4092,
+      "dps": "Medium",
+      "damage": 382,
+      "hitSpeed": "1.42",
+      "range": 2,
+      "critical": 15,
+      "description": "Rushes to lowest HP enemy and detonates below 50% HP with AoE damage",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/goblin_demolisher.webp",
+      "traits": [
+        "goblin",
+        "warrior"
+      ],
+      "extraInfo": [
+        {
+          "key": "Locked",
+          "value": "Not in the Shop at the start of a game. A Recruit quest reward (New, Random or Hidden Recruit) gives a random locked troop and unlocks it in your Shop for the rest of that game."
+        },
+        {
+          "key": "Explosion Radius",
+          "value": "1 / 1 / 1 / 2"
+        },
+        {
+          "key": "Explosion Damage",
+          "value": "400 / 600 / 1200 / 4000"
+        },
+        {
+          "key": "Rush Movement Speed",
+          "value": "+33%"
+        },
+        {
+          "key": "Goblin Orbs",
+          "value": "Never from the Goblin trait or Goblin Queen, unlocked or not"
+        }
+      ]
+    },
+    {
+      "id": "royalghost",
+      "name": "Royal Ghost",
+      "bio": null,
+      "elixir": 3,
+      "hpLevels": "672 / 1075 / 1719 / 2750",
+      "damageLevels": "111 / 178 / 284 / 455",
+      "hp": 2750,
+      "dps": "Medium",
+      "damage": 455,
+      "hitSpeed": "1.11",
+      "range": 1,
+      "critical": 15,
+      "description": "Becomes invisible for 3s every few seconds",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/royal-ghost.webp",
+      "traits": [
+        "undead",
+        "assassin"
+      ],
+      "extraInfo": [
+        {
+          "key": "Cooldown",
+          "value": "5 / 4 / 3 / 1"
+        }
+      ]
+    },
+    {
+      "id": "magic_archer",
+      "name": "Magic Archer",
+      "bio": null,
+      "elixir": 3,
+      "hpLevels": "672 / 1075 / 1719 / 2750",
+      "damageLevels": "84 / 135 / 215 / 344",
+      "hp": 2750,
+      "dps": "Medium",
+      "damage": 344,
+      "hitSpeed": "1.11",
+      "range": 4,
+      "critical": 15,
+      "description": "Shoots a magic arrow that reflects to next target in 2 Hexes every few hits",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/magic_archer.webp",
+      "traits": [
+        "forest",
+        "ranger"
+      ],
+      "extraInfo": [
+        {
+          "key": "Hit Requirement",
+          "value": "5 / 4 / 3 / 1"
+        },
+        {
+          "key": "Bounce Count",
+          "value": "2 / 3 / 4 / 6"
+        },
+        {
+          "key": "Magic Arrow Damage",
+          "value": "200% of attack"
+        }
+      ]
+    },
+    {
+      "id": "executioner",
+      "name": "Executioner",
+      "bio": null,
+      "elixir": 3,
+      "hpLevels": "945 / 1511 / 2418 / 3868",
+      "damageLevels": "118 / 188 / 301 / 482",
+      "hp": 3868,
+      "dps": "Medium",
+      "damage": 482,
+      "hitSpeed": "1.42",
+      "range": 3,
+      "critical": 15,
+      "description": "Throws his boomerang axe at the nearest target across several Hexes",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/executioner.webp",
+      "traits": [
+        "ace",
+        "blaster"
+      ],
+      "extraInfo": [
+        {
+          "key": "Locked",
+          "value": "Not in the Shop at the start of a game. A Recruit quest reward (New, Random or Hidden Recruit) gives a random locked troop and unlocks it in your Shop for the rest of that game."
+        },
+        {
+          "key": "Axe Reach",
+          "value": "4 / 5 / 6 / 7 Hex"
+        }
+      ]
+    },
+    {
+      "id": "giant",
+      "name": "Giant",
+      "bio": null,
+      "elixir": 4,
+      "hpLevels": "1999 / 3398 / 5775 / 9818",
+      "damageLevels": "93 / 158 / 269 / 456",
+      "hp": 9818,
+      "dps": "Very Slow",
+      "damage": 456,
+      "hitSpeed": "2",
+      "range": 1,
+      "critical": 15,
+      "description": "Giant throws the nearest enemy every few seconds, dealing damage based on target's max HP",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/giant.webp",
+      "traits": [
+        "clan",
+        "tank"
+      ],
+      "extraInfo": [
+        {
+          "key": "% of max HP",
+          "value": "20 / 30 / 50 / 80"
+        },
+        {
+          "key": "Cooldown",
+          "value": "5 / 4 / 3 / 2"
+        },
+        {
+          "key": "Stun Duration",
+          "value": "2s"
+        }
+      ]
+    },
+    {
+      "id": "mini_pekka",
+      "name": "Mini P.E.K.K.A",
+      "bio": null,
+      "elixir": 4,
+      "hpLevels": "750 / 1274 / 2165 / 3681",
+      "damageLevels": "124 / 211 / 360 / 611",
+      "hp": 3681,
+      "dps": "Medium",
+      "damage": 611,
+      "hitSpeed": "1.42",
+      "range": 1,
+      "critical": 15,
+      "description": "Once per round: Cooks a pancake that levels up a random ally",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/mini_pekka.webp",
+      "traits": [
+        "ace",
+        "assassin"
+      ],
+      "extraInfo": [
+        {
+          "key": "Hit Requirement",
+          "value": "5 / 4 / 3 / 2"
+        }
+      ]
+    },
+    {
+      "id": "witch",
+      "name": "Witch",
+      "bio": null,
+      "elixir": 4,
+      "hpLevels": "945 / 1605 / 2728 / 4638",
+      "damageLevels": "88 / 149 / 253 / 430",
+      "hp": 4638,
+      "dps": "Very Slow",
+      "damage": 430,
+      "hitSpeed": "1.42",
+      "range": 3,
+      "critical": 15,
+      "description": "Every few seconds, she summons Skeletons",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/witch.webp",
+      "traits": [
+        "undead",
+        "superstar"
+      ],
+      "extraInfo": [
+        {
+          "key": "Skeleton Count",
+          "value": "2 / 3 / 4 / 8"
+        },
+        {
+          "key": "Cooldown",
+          "value": "5s"
+        }
+      ]
+    },
+    {
+      "id": "royal_giant",
+      "name": "Royal Giant",
+      "bio": null,
+      "elixir": 4,
+      "hpLevels": "2080 / 3536 / 6011 / 10218",
+      "damageLevels": "97 / 165 / 279 / 474",
+      "hp": 10218,
+      "dps": "Very Slow",
+      "damage": 474,
+      "hitSpeed": "2",
+      "range": 3,
+      "critical": 15,
+      "description": "Every few seconds, he stuns his target and knocks it back",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/royal_giant.webp",
+      "traits": [
+        "noble",
+        "superstar"
+      ],
+      "extraInfo": [
+        {
+          "key": "Locked",
+          "value": "Not in the Shop at the start of a game. A Recruit quest reward (New, Random or Hidden Recruit) gives a random locked troop and unlocks it in your Shop for the rest of that game."
+        },
+        {
+          "key": "Time",
+          "value": "5 / 4 / 3 / 2"
+        },
+        {
+          "key": "Special Shot Damage",
+          "value": "200% of attack"
+        },
+        {
+          "key": "Stun Duration",
+          "value": "1 / 1 / 1 / 2"
+        }
+      ]
+    },
+    {
+      "id": "princess",
+      "name": "Princess",
+      "bio": null,
+      "elixir": 4,
+      "hpLevels": "672 / 1141 / 1939 / 3296",
+      "damageLevels": "111 / 189 / 322 / 547",
+      "hp": 3296,
+      "dps": "Very Slow",
+      "damage": 547,
+      "hitSpeed": "1.42",
+      "range": 6,
+      "critical": 15,
+      "description": "Fires arrows at the farthest enemy, dealing area damage. Every few hits, area damage slows enemies' Hit and Movement Speed for 3s",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/princess.webp",
+      "traits": [
+        "noble",
+        "blaster"
+      ],
+      "extraInfo": [
+        {
+          "key": "Attack Radius",
+          "value": "2 Hex"
+        },
+        {
+          "key": "Splash Damage",
+          "value": "50%"
+        },
+        {
+          "key": "Hit Requirement",
+          "value": "4 / 3 / 2 / 1"
+        },
+        {
+          "key": "Slowing Arrow Damage",
+          "value": "150% of attack"
+        },
+        {
+          "key": "Slow",
+          "value": "30% / 30% / 30% / 60%"
+        }
+      ]
+    },
+    {
+      "id": "megaknight",
+      "name": "Mega Knight",
+      "bio": null,
+      "elixir": 4,
+      "hpLevels": "1792 / 3047 / 5179 / 8803",
+      "damageLevels": "111 / 189 / 322 / 547",
+      "hp": 8803,
+      "dps": "Very Slow",
+      "damage": 547,
+      "hitSpeed": "2",
+      "range": 1,
+      "critical": 15,
+      "description": "Jumps and strikes the largest group of enemies every few seconds, dealing damage and stunning enemies in its Hex Radius for 2s",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/mega-knight.webp",
+      "traits": [
+        "ace",
+        "tank"
+      ],
+      "extraInfo": [
+        {
+          "key": "Cooldown",
+          "value": "5 / 4 / 3 / 2"
+        },
+        {
+          "key": "Hex",
+          "value": "2 / 2 / 3 / 4"
+        },
+        {
+          "key": "Jump Damage",
+          "value": "100% of attack"
+        }
+      ]
+    },
+    {
+      "id": "bandit",
+      "name": "Bandit",
+      "bio": null,
+      "elixir": 4,
+      "hpLevels": "897 / 1524 / 2592 / 4405",
+      "damageLevels": "111 / 189 / 322 / 547",
+      "hp": 4405,
+      "dps": "Medium",
+      "damage": 547,
+      "hitSpeed": "1.42",
+      "range": 1,
+      "critical": 15,
+      "description": "Dashes to farthest enemy after a few hits, damaging and stunning all in her path for 1s",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/bandit.webp",
+      "traits": [
+        "forest",
+        "assassin"
+      ],
+      "extraInfo": [
+        {
+          "key": "Hit Requirement",
+          "value": "4 / 3 / 2 / 1"
+        },
+        {
+          "key": "Dash Damage",
+          "value": "100% of attack"
+        }
+      ]
     },
     {
       "id": "goblinmachine",
       "name": "Goblin Machine",
       "bio": null,
       "elixir": 4,
-      "hpLevels": "1232 / 2464 / 4929 / 9859",
-      "damageLevels": "101 / 161 / 257 / 410",
-      "hp": 9859,
-      "dps": "Medium",
-      "damage": 410,
-      "hitSpeed": "1.25",
+      "hpLevels": "1345 / 2286 / 3887 / 6607",
+      "damageLevels": "84 / 143 / 243 / 412",
+      "hp": 6607,
+      "dps": "Very Slow",
+      "damage": 412,
+      "hitSpeed": "1.42",
       "range": 1,
-      "extraInfo": [
-        { "key": "Hit Requirement", "value": "3 / 2 / 1 / 1" },
-        { "key": "Rockets", "value": "1 / 2 / 3 / 6" }
-      ],
       "critical": 15,
-      "description": "Fires a rocket at the farthest enemy after certain hits, dealing 50% bonus Damage and stunning them for 1.5s",
+      "description": "Fires a rocket at the farthest enemy after certain hits, dealing 100% bonus damage",
       "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/goblin-machine.webp",
-      "traits": ["goblin"]
-    },
-    {
-      "id": "prince",
-      "name": "Prince",
-      "bio": null,
-      "elixir": 5,
-      "hpLevels": "1063 / 1913 / 3443 / 6198",
-      "damageLevels": "141 / 226 / 361 / 577",
-      "hp": 6198,
-      "dps": "Medium",
-      "damage": 577,
-      "hitSpeed": "1.66",
-      "range": 1,
-      "critical": 15,
-      "description": "Combat Start: Charges at the nearest target, dealing double Damage, pushing back enemies and stunning them for 2s",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/prince.webp",
-      "traits": ["rider"],
+      "traits": [
+        "goblin",
+        "superstar"
+      ],
       "extraInfo": [
-        { "key": "Knockback Distance", "value": "2 / 3 / 4 / 5" }
-      ]
-    },
-    {
-      "id": "goldenknight",
-      "name": "Golden Knight",
-      "bio": null,
-      "elixir": 4,
-      "hpLevels": "1300 / 2340 / 4212 / 7581",
-      "damageLevels": "152 / 304 / 608 / 1216",
-      "hp": 7581,
-      "dps": "Medium",
-      "damage": 1216,
-      "hitSpeed": "1",
-      "range": 1,
-      "critical": 15,
-      "description": "Dashes to the lowest HP enemy after defeating an enemy and deals bonus Damage",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/golden-knight.webp",
-      "traits": ["noble"],
-      "extraInfo": [
-        { "key": "Bonus Damage", "value": "50% / 80% / 150% / 500%" }
-      ]
-    },
-    {
-      "id": "boss_bandit",
-      "name": "Boss Bandit",
-      "bio": null,
-      "elixir": 4,
-      "hpLevels": "975 / 1365 / 1911 / 2675",
-      "damageLevels": "140 / 280 / 561 / 1123",
-      "hp": 2675,
-      "dps": "Medium",
-      "damage": 1123,
-      "hitSpeed": "1.25",
-      "range": 1,
-      "critical": 20,
-      "description": "Dashes to targets when 3 or 4-Hexes away, dealing double damage. Darts back 3 tiles every few hits.",
-      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/boss_bandit.webp",
-      "traits": ["forest"],
-      "extraInfo": [
-        { "key": "Hit Requirement", "value": "4 / 3 / 2 / 2" }
+        {
+          "key": "Hit Requirement",
+          "value": "4 / 3 / 2 / 1"
+        },
+        {
+          "key": "Rockets",
+          "value": "2 / 3 / 4 / 6"
+        }
       ]
     },
     {
       "id": "skeletonking",
       "name": "Skeleton King",
       "bio": null,
-      "elixir": 4,
-      "hpLevels": "1517 / 3034 / 6068 / 12136",
-      "damageLevels": "152 / 304 / 608 / 1216",
-      "hp": 12136,
-      "dps": "Medium",
-      "damage": 1216,
-      "hitSpeed": "2",
+      "elixir": 5,
+      "hpLevels": "1732 / 3118 / 5613 / 10103",
+      "damageLevels": "107 / 193 / 348 / 626",
+      "hp": 10103,
+      "dps": "Very Slow",
+      "damage": 626,
+      "hitSpeed": "1.42",
       "range": 1,
       "critical": 15,
-      "description": "Deals Damage to enemies in a cone radius and summons a Skeleton for every enemy he defeats",
+      "description": "Deals damage to enemies in a cone radius and summons a Skeleton if target is destroyed within 2s of being hit by him",
       "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/skeleton-king.webp",
-      "traits": ["undead"],
-      "extraInfo": null
-    }
-  ],
-  "traits" : [
-    {
-      "id": "rider",
-      "name": "Rider",
-      "description": "Tiles Riders touch are awakened,granting tiled allies bonus hit and movement speed",
-      "type": "role",
-      "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/rider_trait.webp",
-      "bonuses": [
+      "traits": [
+        "undead",
+        "warrior"
+      ],
+      "extraInfo": [
         {
-          "effect": "+30% Hit and movement speed",
-          "threshold": 1
-        },
-        {
-          "effect": "+60% Hit and movement speed",
-          "threshold": 2
-        },
-        {
-          "effect": "+120% Hit and movement speed",
-          "threshold": 3
-        },
-        {
-          "effect": "+400% Hit and movement speed",
-          "threshold": 4
+          "key": "Cone Radius",
+          "value": "2 / 2 / 2 / 3"
         }
       ]
     },
     {
-      "id": "forest",
-      "name": "Forest",
-      "description": "Lowest HP% Forest gains invisibility and bonus Hit Speed for 2.5s every few seconds",
+      "id": "goldenknight",
+      "name": "Golden Knight",
+      "bio": null,
+      "elixir": 5,
+      "hpLevels": "1300 / 2340 / 4212 / 7581",
+      "damageLevels": "162 / 292 / 526 / 947",
+      "hp": 7581,
+      "dps": "Medium",
+      "damage": 947,
+      "hitSpeed": "1.42",
+      "range": 1,
+      "critical": 15,
+      "description": "Dashes to the lowest HP enemy, after defeating an enemy, and deals bonus damage",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/golden-knight.webp",
+      "traits": [
+        "noble",
+        "warrior"
+      ],
+      "extraInfo": [
+        {
+          "key": "Dash Damage",
+          "value": "200% / 250% / 300% / 500% of attack"
+        }
+      ]
+    },
+    {
+      "id": "archerqueen",
+      "name": "Archer Queen",
+      "bio": null,
+      "elixir": 5,
+      "hpLevels": "867 / 1560 / 2808 / 5054",
+      "damageLevels": "107 / 193 / 348 / 626",
+      "hp": 5054,
+      "dps": "Very Slow",
+      "damage": 626,
+      "hitSpeed": "1.42",
+      "range": 3,
+      "critical": 15,
+      "description": "Becomes invisible and rapidly fires 4 shots every few hits",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/archer-queen.webp",
+      "traits": [
+        "clan",
+        "superstar"
+      ],
+      "extraInfo": [
+        {
+          "key": "Hit Requirement",
+          "value": "5 / 4 / 3 / 2"
+        },
+        {
+          "key": "Target",
+          "value": "2 / 3 / 4 / 6"
+        },
+        {
+          "key": "Invisibility",
+          "value": "2s"
+        },
+        {
+          "key": "Invisibility Damage",
+          "value": "60% of attack"
+        }
+      ]
+    },
+    {
+      "id": "boss_bandit",
+      "name": "Boss Bandit",
+      "bio": null,
+      "elixir": 5,
+      "hpLevels": "1300 / 2340 / 4212 / 7581",
+      "damageLevels": "107 / 193 / 348 / 626",
+      "hp": 7581,
+      "dps": "Very Slow",
+      "damage": 626,
+      "hitSpeed": "1.11",
+      "range": 1,
+      "critical": 15,
+      "description": "Dashes to targets when 3 or 4-Hexes away, dealing double damage. Darts back 3 tiles every few hits.",
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/boss_bandit.webp",
+      "traits": [
+        "forest",
+        "tank"
+      ],
+      "extraInfo": [
+        {
+          "key": "Hit Requirement",
+          "value": "4 / 3 / 2 / 2"
+        },
+        {
+          "key": "Dash Damage",
+          "value": "150% / 200% / 300% / 600% of attack"
+        }
+      ]
+    }
+  ],
+  "traits": [
+    {
+      "id": "clan",
+      "name": "Clan",
+      "description": "HP below 50%: Clans recover HP and gain bonus Hit Speed for 3s (1x per round) Can't overheal past max HP.",
       "type": "origin",
-      "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/forest_trait.webp",
+      "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/clan_trait.webp",
       "bonuses": [
         {
-          "effect": "+30% Hit Speed every 5s",
+          "effect": "30% HP Recovery, +15% Hit Speed",
           "threshold": 2
         },
         {
-          "effect": "+50% Hit Speed every 4s",
+          "effect": "50% HP Recovery, +30% Hit Speed",
           "threshold": 4
         },
         {
-          "effect": "+100% Hit Speed every 3s",
+          "effect": "100% HP Recovery, +60% Hit Speed",
           "threshold": 6
         }
       ]
     },
     {
-      "id": "clan",
-      "name": "Clan",
-      "description": "Clans gain bonus HP and the strongest gains bonus hit speed",
+      "id": "noble",
+      "name": "Noble",
+      "description": "Noble troops deal bonus and take reduced damage",
       "type": "origin",
-      "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/clan_trait.webp",
+      "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/noble_trait.webp",
       "bonuses": [
         {
-          "effect": "+20%, +20%",
+          "effect": "+15% damage, -15% damage taken",
           "threshold": 2
         },
         {
-          "effect": "+50%, +50%",
+          "effect": "+30% damage, -30% damage taken",
           "threshold": 4
         },
         {
-          "effect": "+100%, +100%",
+          "effect": "+60% damage, -60% damage taken",
           "threshold": 6
         }
       ]
@@ -676,7 +1003,7 @@
     {
       "id": "goblin",
       "name": "Goblin",
-      "description": "Grants an Orb containing a random Goblin, with a fully activated Trait awarding multiple Goblins per round!",
+      "description": "Combat Start: Grants a random Goblin Orb Every Goblin of the rolled cost is equally likely, except Goblin Demolisher (never given).",
       "type": "origin",
       "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/goblin_trait.webp",
       "bonuses": [
@@ -685,32 +1012,11 @@
           "threshold": 2
         },
         {
-          "effect": "Gain a 3 or 4-Elixir Goblin",
+          "effect": "Gain a 2 or 3-Elixir Goblin and a 3 or 4-Elixir Goblin",
           "threshold": 4
         },
         {
-          "effect": "Gain a 2, 3, and 4-Elixir Goblin each round",
-          "threshold": 6
-        }
-      ]
-    },
-    {
-      "id": "noble",
-      "name": "Noble",
-      "description": "Nobles gain bonus and take less damage",
-      "type": "origin",
-      "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/noble_trait.webp",
-      "bonuses": [
-        {
-          "effect": "-10% damage taken, +20% damage",
-          "threshold": 2
-        },
-        {
-          "effect": "-25% damage taken, +50% damage",
-          "threshold": 4
-        },
-        {
-          "effect": "-50% damage taken, +100% damage",
+          "effect": "Gain a 2, 3, and 4-Elixir Goblin each round. Goblins gain +35% Critical Chance and +50% Critical Damage",
           "threshold": 6
         }
       ]
@@ -718,7 +1024,7 @@
     {
       "id": "undead",
       "name": "Undead",
-      "description": "Each ally defeated increases all Undeads’ HP and damage for the rest of the game",
+      "description": "Every unit defeated increases Undeads' HP and damage for the rest of the game Every death in battle, from either side, adds a permanent stack to each living Undead troop. Bonus = stacks x current tier value.",
       "type": "origin",
       "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/undead_trait.webp",
       "bonuses": [
@@ -731,121 +1037,369 @@
           "threshold": 4
         },
         {
-          "effect": "+6%",
+          "effect": "+4%",
+          "threshold": 6
+        }
+      ]
+    },
+    {
+      "id": "forest",
+      "name": "Forest",
+      "description": "Forests gain bonus Hit Speed. Every few seconds, the lowest HP Forest becomes invisible for 2s",
+      "type": "origin",
+      "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/forest_trait.webp",
+      "bonuses": [
+        {
+          "effect": "+15% Hit Speed every 4.5s",
+          "threshold": 2
+        },
+        {
+          "effect": "+30% Hit Speed every 3.5s",
+          "threshold": 4
+        },
+        {
+          "effect": "+60% Hit Speed every 2.5s",
+          "threshold": 6
+        }
+      ]
+    },
+    {
+      "id": "ace",
+      "name": "Ace",
+      "description": "Combat Start: Aces gain bonus damage and lifesteal. Strongest ally becomes Captain and has triple the bonus Any ally can be Captain, Ace or not: highest star level first, then highest Elixir cost, then highest HP.",
+      "type": "origin",
+      "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/ace_trait.webp",
+      "bonuses": [
+        {
+          "effect": "+10% damage and heals 15% of damage dealt",
+          "threshold": 2
+        },
+        {
+          "effect": "+20% damage and heals 25% of damage dealt",
+          "threshold": 4
+        },
+        {
+          "effect": "+50% damage and heals 50% of damage dealt",
+          "threshold": 6
+        }
+      ]
+    },
+    {
+      "id": "tank",
+      "name": "Tank",
+      "description": "Tanks gain a shield and are immune to control effects until it breaks",
+      "type": "role",
+      "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/tank_trait.webp",
+      "bonuses": [
+        {
+          "effect": "Shield: 50% max HP",
+          "threshold": 2
+        },
+        {
+          "effect": "Shield: 100% max HP",
+          "threshold": 4
+        },
+        {
+          "effect": "Shield: 200% max HP",
+          "threshold": 6
+        }
+      ]
+    },
+    {
+      "id": "ranger",
+      "name": "Ranger",
+      "description": "Rangers gain bonus Hit Speed per attack, stacking up to 10x Skills do not add stacks.",
+      "type": "role",
+      "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/ranger_trait.webp",
+      "bonuses": [
+        {
+          "effect": "+5%",
+          "threshold": 2
+        },
+        {
+          "effect": "+8%",
+          "threshold": 4
+        },
+        {
+          "effect": "+12%",
+          "threshold": 6
+        }
+      ]
+    },
+    {
+      "id": "assassin",
+      "name": "Assassin",
+      "description": "Combat Start: Assassins leap to enemy backline. Defeating a troop grants bonus Hit Speed for 3s Each kill starts its own bonus, so quick kills stack.",
+      "type": "role",
+      "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/assassin_trait.webp",
+      "bonuses": [
+        {
+          "effect": "+50% Hit Speed",
+          "threshold": 2
+        },
+        {
+          "effect": "+100% Hit Speed",
+          "threshold": 4
+        },
+        {
+          "effect": "+200% Hit Speed",
+          "threshold": 6
+        }
+      ]
+    },
+    {
+      "id": "blaster",
+      "name": "Blaster",
+      "description": "Blasters gain +1 Range and extra damage based on distance The +1 Range applies to basic attacks only. The damage bonus applies to every hit, skills included.",
+      "type": "role",
+      "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/blaster_trait.webp",
+      "bonuses": [
+        {
+          "effect": "+10% damage per Hex",
+          "threshold": 2
+        },
+        {
+          "effect": "+15% damage per Hex",
+          "threshold": 4
+        },
+        {
+          "effect": "+30% damage per Hex",
+          "threshold": 6
+        }
+      ]
+    },
+    {
+      "id": "warrior",
+      "name": "Warrior",
+      "description": "Warriors gain bonus Hit and Movement Speed 5s after combat start",
+      "type": "role",
+      "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/warrior_trait.webp",
+      "bonuses": [
+        {
+          "effect": "+30% Hit Speed, +30% Movement Speed",
+          "threshold": 2
+        },
+        {
+          "effect": "+60% Hit Speed, +60% Movement Speed",
+          "threshold": 4
+        },
+        {
+          "effect": "+120% Hit Speed, +120% Movement Speed",
+          "threshold": 6
+        }
+      ]
+    },
+    {
+      "id": "superstar",
+      "name": "Superstar",
+      "description": "Combat Start: Superstars' ability bar is partially filled with a 50% chance to recast their ability Maximum 4 recasts in a row.",
+      "type": "role",
+      "icon": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/superstar_trait.webp",
+      "bonuses": [
+        {
+          "effect": "1/3 ability bar",
+          "threshold": 2
+        },
+        {
+          "effect": "2/3 ability bar",
+          "threshold": 4
+        },
+        {
+          "effect": "3/3 ability bar",
           "threshold": 6
         }
       ]
     }
   ],
-  "rulers" : [
+  "rulers": [
     {
-      "id" : "ronin",
-      "name" : "Ronin",
-      "hp" : "10",
-      "team_size_multiplayer" : 0,
-      "image" : "https://raw.githubusercontent.com/saqsin/testdata/main/webp/ronin_ruler.webp",
-      "ability" : "Ability: Before the battle begins, choose a tile on the battlefield. At battle start, Ronin readies his blades, and when an enemy troop steps on the chosen tile, he unleashes an X-shaped strike, damaging all troops in his way. The troop on the center tile takes double damage.",
-      "extraInfo":[
-        {"key":"Quest","value":"Defeat 1/3/5 enemy troops with Double Edge in one game."}
+      "id": "barbarian_king",
+      "name": "Barbarian King",
+      "hp": "10",
+      "team_size_multiplayer": 0,
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/barbarian_king_ruler.webp",
+      "ability": "Ability: +1 Clan Trait. Combat Start: Allies gain stackable +15% Hit and Movement Speed for each round lost",
+      "extraInfo": [
+        {
+          "key": "Quest",
+          "value": "Lose 3/6/9 HP"
+        },
+        {
+          "key": "Details",
+          "value": "Counts toward the Clan Trait. Ties don't count; no cap. New ruler in Season 12."
+        }
       ]
     },
     {
-      "id" : "tomb_queen",
-      "name" : "Tomb Queen",
-      "hp" : "10",
-      "team_size_multiplayer" : 0,
-      "image" : "https://raw.githubusercontent.com/saqsin/testdata/main/webp/tomb_queen_ruler.webp",
-      "ability" : "Ability: Combat Start: Spawns a Tombstone and once it's destroyed, she rises from the building to join the fight",
-      "extraInfo":[
-        {"key":"Quest","value":"Tombstone summons 3/15/50 troops in one game"}
+      "id": "ronin",
+      "name": "Ronin",
+      "hp": "10",
+      "team_size_multiplayer": 0,
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/ronin_ruler.webp",
+      "ability": "Ability: Before the battle begins, choose a tile on the battlefield. When an enemy troop steps on the chosen tile, Ronin unleashes an X-shaped strike, damaging all troops in the way based on charge time",
+      "extraInfo": [
+        {
+          "key": "Quest",
+          "value": "Defeat 1/3/5 enemy troops with Double Edge"
+        },
+        {
+          "key": "Details",
+          "value": "True damage 25% of target's max HP, +17.5% per 1s of charge, up to 130% after 6s; the cross grows from 1 to 8 Hexes"
+        }
       ]
     },
     {
-      "id" : "royale_king",
-      "name" : "Royale King",
-      "hp" : "10",
-      "team_size_multiplayer" : 0,
-      "image" : "https://raw.githubusercontent.com/saqsin/testdata/main/webp/royaleking_ruler.webp",
-      "ability" : "Ability: Losing grants you +4-8 bonus Elixir at random",
-      "extraInfo":[
-        {"key":"Quest","value":"Lose 1/2/4 rounds in one game"}
+      "id": "tomb_queen",
+      "name": "Tomb Queen",
+      "hp": "10",
+      "team_size_multiplayer": 0,
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/tomb_queen_ruler.webp",
+      "ability": "Ability: Combat Start: Spawns a Tombstone and once it's destroyed, she rises from the building to join the fight",
+      "extraInfo": [
+        {
+          "key": "Quest",
+          "value": "Summon 3/15/50 troops"
+        },
+        {
+          "key": "Details",
+          "value": "Tombstone and Queen take no team slot. The Tombstone can be moved during the Deploy Phase"
+        }
       ]
     },
     {
-      "id" : "spirit_empress",
-      "name" : "Spirit Empress",
-      "hp" : "10",
-      "team_size_multiplayer" : 0,
-      "image" : "https://raw.githubusercontent.com/saqsin/testdata/main/webp/spiritempress_ruler.webp",
-      "ability" : "Ability: Every merge grants you +1 bonus Elixir",
-      "extraInfo":[
-        {"key":"Quest","value":"Merge 3/15/50 torrps in one game"}
+      "id": "royale_king",
+      "name": "Royale King",
+      "hp": "10",
+      "team_size_multiplayer": 0,
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/royaleking_ruler.webp",
+      "ability": "Ability: Losing grants you +4-8 bonus Elixir at random",
+      "extraInfo": [
+        {
+          "key": "Quest",
+          "value": "Lose 3/6/9 HP"
+        },
+        {
+          "key": "Details",
+          "value": "Ties don't count; no cap"
+        }
       ]
     },
     {
-      "id" : "goblin_queen",
-      "name" : "Goblin Queen",
-      "hp" : "12",
-      "team_size_multiplayer" : 0,
-      "image" : "https://raw.githubusercontent.com/saqsin/testdata/main/webp/goblinqueen_ruler.webp",
-      "ability" : "Abiility: Queen joins Goblin Trait. Defeating an enemy results in a 33% chance of gaining a Goblin",
-      "extraInfo":[
-        {"key":"Quest","value":"Get 3/10/25 Goblins from Goblin Trait or Goblin Queen's passive ability"}
+      "id": "spirit_empress",
+      "name": "Spirit Empress",
+      "hp": "10",
+      "team_size_multiplayer": 0,
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/spiritempress_ruler.webp",
+      "ability": "Ability: Every merge grants you +1 Elixir (Max: 5 per round)",
+      "extraInfo": [
+        {
+          "key": "Quest",
+          "value": "Merge 3/20/45 troops"
+        }
       ]
     },
     {
-      "id" : "elixir_loong",
-      "name" : "Elixir Loong",
-      "hp" : "10",
-      "team_size_multiplayer" : 1,
-      "image" : "https://raw.githubusercontent.com/saqsin/testdata/main/webp/loong_ruler.webp",
-      "ability" : "Ability: Gain +1 Elixir per round and +1 Team Size",
-      "extraInfo":[
-        {"key":"Quest","value":"Win 2/3/5 rounds in a row"}
+      "id": "goblin_queen",
+      "name": "Goblin Queen",
+      "hp": "12",
+      "team_size_multiplayer": 0,
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/goblinqueen_ruler.webp",
+      "ability": "Ability: Queen joins Goblin Trait. Defeating an enemy results in a 33% chance of gaining a Goblin",
+      "extraInfo": [
+        {
+          "key": "Quest",
+          "value": "Get 2/8/20 Goblins from Goblin Trait or Goblin Queen's passive ability"
+        },
+        {
+          "key": "Details",
+          "value": "Ruler HP 12 instead of 10. 31% Goblin, 31% Spear Goblins, 25% Dart Goblin, 12.5% Goblin Machine. Never gives Goblin Demolisher."
+        }
       ]
     },
     {
-      "id" : "battle_machine",
-      "name" : "Battle Machine",
-      "hp" : "10",
-      "team_size_multiplayer" : -1,
-      "image" : "https://raw.githubusercontent.com/saqsin/testdata/main/webp/battle_machine_ruler.webp",
-      "ability" : "Ability: Brings one random 1/2/3/4-Star building into battle in Rounds 1/3/5/8, -1 max Team Size",
-      "extraInfo":[
-        {"key":"Quest","value":"Buildings destroy 1/5/15 troops in a row"}
+      "id": "elixir_loong",
+      "name": "Elixir Loong",
+      "hp": "10",
+      "team_size_multiplayer": 1,
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/loong_ruler.webp",
+      "ability": "Ability: Gain +1 Elixir per round and +1 Team Size",
+      "extraInfo": [
+        {
+          "key": "Quest",
+          "value": "Win 2/3/5 rounds (no streak needed)"
+        }
       ]
     },
     {
-      "id" : "echo_sage",
-      "name" : "Echo Sage",
-      "hp" : "10",
-      "team_size_multiplayer" : 0,
-      "image" : "https://raw.githubusercontent.com/saqsin/testdata/main/webp/echo_sage_ruler.webp",
-      "ability" : "Ability: Summons The Echo who knocks out the nearest enemy, or enemies, after charging",
-      "extraInfo":[
-        {"key":"Quest","value":"Knock out 2/6/18 troops in one game"}
+      "id": "battle_machine",
+      "name": "Battle Machine",
+      "hp": "10",
+      "team_size_multiplayer": -1,
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/battle_machine_ruler.webp",
+      "ability": "Ability: Brings one random 1/2/3/4-Star building into battle in Rounds 1/3/5/8, -1 max Team Size",
+      "extraInfo": [
+        {
+          "key": "Quest",
+          "value": "Buildings destroy 1/5/15 troops (Elixir gained via Elixir Collector also counts as 1)"
+        },
+        {
+          "key": "Details",
+          "value": "Buildings take no team slot. Possible buildings: Elixir Collector, Inferno Tower, Mortar, Tesla, X-Bow"
+        }
       ]
     },
     {
-      "id" : "grand_warden",
-      "name" : "Grand Warden",
-      "hp" : "10",
-      "team_size_multiplayer" : 0,
-      "image" : "https://raw.githubusercontent.com/saqsin/testdata/main/webp/grand_warden_ruler.webp",
-      "ability" : "Ability: Grants a random Shield to the lowest-HP% ally at 5s and 15s. The second Shield impacts a 3-tile radius upon breaking.",
-      "extraInfo":[
-        {"key":"Quest","value":"Shields affect 3/10/20 troops in one game"}
+      "id": "echo_sage",
+      "name": "Echo Sage",
+      "hp": "10",
+      "team_size_multiplayer": 0,
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/echo_sage_ruler.webp",
+      "ability": "Ability: Summon The Echo who charges, then knocks out nearest enemy and surrounding targets once per round",
+      "extraInfo": [
+        {
+          "key": "Quest",
+          "value": "Knock out 2/4/8 troops"
+        },
+        {
+          "key": "Details",
+          "value": "The Echo takes no team slot"
+        }
       ]
     },
     {
-      "id" : "dagger_duchess",
-      "name" : "Dagger Duchess",
-      "hp" : "10",
-      "team_size_multiplayer" : 0,
-      "image" : "https://raw.githubusercontent.com/saqsin/testdata/main/webp/dagger_duchess_ruler.webp",
-      "ability" : "Ability: Leaves you a Dagger to equip to any troop",
-      "extraInfo":[
-        {"key":"Quest","value":"Win 1/2/4 rounds in less than 8s"}
+      "id": "grand_warden",
+      "name": "Grand Warden",
+      "hp": "10",
+      "team_size_multiplayer": 0,
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/grand_warden_ruler.webp",
+      "ability": "Ability: Grants a random Shield to the lowest-HP% ally at 5s and 15s",
+      "extraInfo": [
+        {
+          "key": "Quest",
+          "value": "Shields affect 2/8/16 troops"
+        },
+        {
+          "key": "Details",
+          "value": "One Shield type per game. Shield = 50% of max HP; on break the effect covers 2 Hexes. Rage Shield 31%, Slowdown Shield 31%, Star Shield 7%, Lava Shield 31%"
+        }
+      ]
+    },
+    {
+      "id": "dagger_duchess",
+      "name": "Dagger Duchess",
+      "hp": "10",
+      "team_size_multiplayer": 0,
+      "image": "https://raw.githubusercontent.com/saqsin/testdata/main/webp/dagger_duchess_ruler.webp",
+      "ability": "Ability: Leaves you a Dagger to equip to any troop that grants them bonus damage, Range, and Hit Speed",
+      "extraInfo": [
+        {
+          "key": "Quest",
+          "value": "Win 1/2/4 rounds in less than 10s"
+        },
+        {
+          "key": "Details",
+          "value": "Duchess' Dagger: Durability 8, Range +1, Hit Speed +180%, Damage +20%"
+        }
       ]
     }
   ]
